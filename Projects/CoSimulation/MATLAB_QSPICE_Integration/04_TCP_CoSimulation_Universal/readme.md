@@ -2,7 +2,7 @@
 
 A plug-and-play discrete-time TCP co-simulation template between **QSPICE** and **MATLAB** or **GNU Octave**. It is designed for quick functional evaluation of custom control or signal-processing algorithms without setting up code generation or rewriting C++ interface code for every new experiment.
 
-![alt text](./screen-capture.gif)
+![alt text](./screen-capture.png)
 
 ## Overview
 

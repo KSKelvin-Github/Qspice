@@ -627,7 +627,7 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
         grid(ax1, 'on');
         ylabel(ax1, sprintf('Amplitude%s', yUnitLbl));
         title(ax1, sprintf('Overlay: %s  vs  %s', res.label1, res.label2), 'Interpreter', 'none');
-        legend(ax1, 'Location', 'east', 'Interpreter', 'none');
+        legend(ax1, 'Location', 'southeast', 'Interpreter', 'none');
 
         % --- Panel 2: Signed Error ---
         cla(ax2);
@@ -646,7 +646,7 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
         ylabel(ax2, sprintf('\\Delta%s', yUnitLbl));
         title(ax2, sprintf('Signed Difference (QSPICE - LTspice)   |   RMSE = %.4g %s   |   Max |\\Delta| = %.4g %s', ...
               m.rmse, uStr, m.maxAbsErr, uStr));
-        legend(ax2, 'Location', 'east');
+        legend(ax2, 'Location', 'southeast');
 
         % --- Panel 3: Normalized Error % OR Parity ---
         cla(ax3);

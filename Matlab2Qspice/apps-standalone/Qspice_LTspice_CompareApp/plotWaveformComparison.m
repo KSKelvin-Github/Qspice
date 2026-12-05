@@ -68,7 +68,7 @@ function fig = plotWaveformComparison(res, varargin)
     ylabel(ax1, sprintf('Amplitude%s', yUnitLbl));
     title(ax1, sprintf('Overlay: %s  vs  %s   [%s]', ...
           res.label1, res.label2, m.closenessGrade), 'Interpreter', 'none');
-    legend(ax1, 'Location', 'east', 'Interpreter', 'none');
+    legend(ax1, 'Location', 'southeast', 'Interpreter', 'none');
 
     % --- Panel 2: Signed Pointwise Difference ---
     ax2 = subplot(3, 1, 2);
@@ -89,7 +89,7 @@ function fig = plotWaveformComparison(res, varargin)
     ylabel(ax2, sprintf('\\Delta (Cmp - Ref)%s', yUnitLbl));
     title(ax2, sprintf('Difference  |  RMSE = %.4g %s (%.3g%% Pk-Pk)  |  MAE = %.4g %s  |  Max |\\Delta| = %.4g %s  |  r = %.6f', ...
           m.rmse, uStr, m.nrmsePkPkPct, m.mae, uStr, m.maxAbsErr, uStr, m.pearsonR));
-    legend(ax2, 'Location', 'east');
+    legend(ax2, 'Location', 'southeast');
 
     % --- Panel 3: Relative Error % OR Parity Scatter ---
     ax3 = subplot(3, 1, 3);

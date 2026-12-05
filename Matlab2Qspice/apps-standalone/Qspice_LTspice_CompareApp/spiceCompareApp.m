@@ -70,7 +70,7 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
     hFilter1 = uicontrol('Parent', pLeft, 'Style', 'edit', 'Units', 'normalized', ...
         'Position', [0.21, 0.888, 0.48, 0.028], 'String', '', ...
         'BackgroundColor', 'w', 'HorizontalAlignment', 'left', ...
-        'Callback', @(~,~) refreshSignalList(1));
+        'Callback', @(~,~) onFilterChanged(1));
 
     hStep1 = uicontrol('Parent', pLeft, 'Style', 'popupmenu', 'Units', 'normalized', ...
         'Position', [0.71, 0.888, 0.26, 0.028], 'String', {'Step 1'}, ...
@@ -106,7 +106,7 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
     hFilter2 = uicontrol('Parent', pLeft, 'Style', 'edit', 'Units', 'normalized', ...
         'Position', [0.21, 0.611, 0.48, 0.028], 'String', '', ...
         'BackgroundColor', 'w', 'HorizontalAlignment', 'left', ...
-        'Callback', @(~,~) refreshSignalList(2));
+        'Callback', @(~,~) onFilterChanged(2));
 
     hStep2 = uicontrol('Parent', pLeft, 'Style', 'popupmenu', 'Units', 'normalized', ...
         'Position', [0.71, 0.611, 0.26, 0.028], 'String', {'Step 1'}, ...
@@ -121,8 +121,9 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
     % --- Auto-match checkbox ---
     hAutoMatch = uicontrol('Parent', pLeft, 'Style', 'checkbox', 'Units', 'normalized', ...
         'Position', [0.03, 0.408, 0.94, 0.028], ...
-        'String', 'Auto-match signal name when clicking File 1', ...
-        'Value', 1, 'FontSize', 8.5, 'BackgroundColor', [0.97, 0.98, 0.99]);
+        'String', 'Auto-match signal name (case-insensitive)', ...
+        'Value', 1, 'FontSize', 8.5, 'BackgroundColor', [0.97, 0.98, 0.99], ...
+        'Callback', @(~,~) onAutoMatchToggled());
 
     % --- Comparison Settings Panel ---
     pOpts = uipanel('Parent', pLeft, 'Title', 'Comparison Settings', ...
@@ -353,13 +354,77 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
         set(hLst, 'String', vis, 'Value', 1);
     end
 
+    function onFilterChanged(slot)
+        refreshSignalList(slot);
+        if ~isempty(state.raw1) && ~isempty(state.raw2)
+            if get(hAutoMatch, 'Value') == 1
+                sig = getSelectedSignal(slot);
+                if ~isempty(sig)
+                    matchSignalInSlot(3 - slot, sig);
+                end
+            end
+            runComparisonIfReady();
+        end
+    end
+
+    function onAutoMatchToggled()
+        if get(hAutoMatch, 'Value') == 1 && ~isempty(state.raw1) && ~isempty(state.raw2)
+            sig1 = getSelectedSignal(1);
+            if ~isempty(sig1)
+                matchSignalInSlot(2, sig1);
+                runComparisonIfReady();
+            end
+        end
+    end
+
+    function s = normalizeSigName(name)
+        s = lower(regexprep(strtrim(char(name)), '\s+', ''));
+    end
+
+    function matched = matchSignalInSlot(targetSlot, sigName)
+    % Case-insensitive, whitespace-normalized match in targetSlot.
+    % Searches currently filtered list first; if hidden by filter, searches
+    % all signals in targetSlot and clears its filter so the match is visible.
+        matched = false;
+        if targetSlot == 1
+            raw = state.raw1; vis = state.visNames1; hFilt = hFilter1; hLst = hList1;
+        else
+            raw = state.raw2; vis = state.visNames2; hFilt = hFilter2; hLst = hList2;
+        end
+        if isempty(raw) || isempty(sigName)
+            return;
+        end
+
+        targetKey = normalizeSigName(sigName);
+
+        % 1. Search visible (filtered) list first
+        visKeys = cellfun(@normalizeSigName, vis, 'UniformOutput', false);
+        hit = find(strcmp(visKeys, targetKey), 1);
+        if ~isempty(hit)
+            set(hLst, 'Value', hit);
+            matched = true;
+            return;
+        end
+
+        % 2. Search full signal list and clear target filter if found
+        allKeys = cellfun(@normalizeSigName, raw.allVariableNames, 'UniformOutput', false);
+        hitAll = find(strcmp(allKeys, targetKey), 1);
+        if ~isempty(hitAll)
+            set(hFilt, 'String', '');
+            refreshSignalList(targetSlot);
+            set(hLst, 'Value', hitAll);
+            matched = true;
+        end
+    end
+
     function autoSelectInitialPair()
-        % Pick first matching voltage/current signal between both files
+        % Pick first matching voltage/current signal between both files (case-insensitive)
         if isempty(state.raw1) || isempty(state.raw2)
             return;
         end
+        norm2 = cellfun(@normalizeSigName, state.visNames2, 'UniformOutput', false);
         for i = 1:numel(state.visNames1)
-            hit = find(strcmpi(state.visNames2, state.visNames1{i}), 1);
+            hit = find(strcmp(norm2, normalizeSigName(state.visNames1{i})), 1);
             if ~isempty(hit)
                 set(hList1, 'Value', i);
                 set(hList2, 'Value', hit);
@@ -372,13 +437,10 @@ function fig = spiceCompareApp(ltFileInit, qFileInit)
         if isempty(state.raw1) || isempty(state.raw2)
             return;
         end
-        if slot == 1 && get(hAutoMatch, 'Value') == 1
-            sig1 = getSelectedSignal(1);
-            if ~isempty(sig1)
-                hit = find(strcmpi(state.visNames2, sig1), 1);
-                if ~isempty(hit)
-                    set(hList2, 'Value', hit);
-                end
+        if get(hAutoMatch, 'Value') == 1
+            sig = getSelectedSignal(slot);
+            if ~isempty(sig)
+                matchSignalInSlot(3 - slot, sig);
             end
         end
         runComparisonIfReady();

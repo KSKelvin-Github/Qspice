@@ -1,0 +1,51 @@
+* Generated with LTspice2Qspice_Netlist.m (by KSKelvin)
+* ANSI Encoding | Created 26-Nov-2026 (261126)
+* Convert LTspice subcircuit into Qspice subcircuit
+*
+.subckt LT1001 1 2 3 4 5
+*A1 0 N004 0 0 0 0 X 0 OTA g=150u Iout=7u Cout=28p en=9.8n enk=4 Vhigh=1e308 Vlow=-1e308
+XA1 0 N004 0 0 0 0 X 0 LTspiceOTA-SymVddVss-A1 g=150u Iout=7u Cout=28p en=9.8n enk=4 Vhigh=1e308 Vlow=-1e308
+* Qspice version of A-device OTA : Symmetric Vdd/Vss with Current Limit
+.subckt LTspiceOTA-SymVddVss-A1 N1 N2 N3 N4 N5 N6 N7 N8
+Ã1 Vdd Vss O1 N1 N2 N3 N4 ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ MultGmAmp Gm=Gm Iout=Iout Isnk=abs(Isink) VOS1=ref EN=en ENK=enk IN=in INK=ink Rout=Rout Capvdd=Cout/2 Capvss=Cout/2 Vdsat=1p
+×1 «O1 0 N7 N6» Turns=1 1
+V1 Vdd 0 Vdd
+V2 Vss 0 Vss
+.param g=1 Vhigh=2 Vlow=0 Iout=10µ Isink=Iout ref=0 en=0 enk=0 in=0 ink=0 Rout=1/1e-12 Cout=0
+.param Gm=max(1p,g) ; cannot accept Gm=0
+.param Vdd=min(Vhigh,1e9) ; limit max Vdd to 1e9
+.param Vss=max(Vlow,-1e9) ; limit min Vss to -1e9
+.ends LTspiceOTA-SymVddVss-A1
+*A2 2 1 0 0 0 0 0 0 OTA g=0 in=.1p ink=70
+XA2 2 1 0 0 0 0 0 0 LTspiceOTA-NC-A2 g=0 in=.1p ink=70
+* Qspice version of A-device OTA : no output connection
+.subckt LTspiceOTA-NC-A2 N1 N2 N3 N4 N5 N6 N7 N8
+Ã1 Vdd Vss O N1 N2 N3 N4 ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ MultGmAmp Gm=Gm EN=en ENK=enk IN=in INK=ink
+V1 Vdd 0 0
+V2 Vss 0 0
+.param g=1 en=0 enk=0 in=0 ink=0
+.param Gm=max(1p,g) ; cannot accept Gm=0
+.ends LTspiceOTA-NC-A2
+C2 N004 0 .75p Rpar=100K noiseless
+R1 3 X 10G noiseless
+R2 X 4 10G noiseless
+M1 3 N005 5 5 N temp=27
+M2 4 N005 5 5 P temp=27
+D1 5 X X
+C3 N005 0 .075p Rpar=1Meg noiseless
+D4 2 1 DI
+C5 2 1 1p Rpar=80Meg
+C7 3 5 .2p
+C8 5 4 .2p
+B1 0 N004 I=10u*dnlim(uplim(V(1),V(3)-.9,.3), V(4)+.9, .3)+1n*V(1)
+B2 N004 0 I=10u*dnlim(uplim(V(2),V(3)-.899,.3), V(4)+.899, .3)+1n*V(2)
+B3 0 N005 I=1u*dnlim(uplim(V(x),V(3)-.9,.5), V(4)+.9,.5)+1p*V(x)
+C9 3 1 .5p Rpar=1.12T noiseless
+C4 1 4 .5p Rpar=1.12T noiseless
+C6 2 4 .5p Rpar=1.12T noiseless
+C10 3 2 .5p Rpar=1.12T noiseless
+.model X D(Ron=10K Roff=1T Vfwd=.82 Vrev=.82 epsilon=.1 revepsilon=.1)
+.model N VDMOS(Vto=-300m Kp=50m)
+.model P VDMOS(Vto=300m Kp=50m pchan)
+.model DI D(Ron=1.15K Roff=1G Vfwd=1 Vrev=1 epsilon=1 revepsilon=1 noiseless)
+.ends LT1001

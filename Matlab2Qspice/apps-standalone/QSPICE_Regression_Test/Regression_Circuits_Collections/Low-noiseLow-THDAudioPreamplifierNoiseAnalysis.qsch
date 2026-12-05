@@ -1,0 +1,1229 @@
+ÿØÿÛ«schematic
+  «component (3900,-3300) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "V2"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "15"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (3100,-3300) 12 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (180,-130) 1.4 75 0 0x1000000 -1 -1 "V3"»
+      «text (180,130) 1.4 75 0 0x1000000 -1 -1 "15"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (3400,-7300) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R2"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "499"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4700,-7300) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R3"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4700,-8600) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R4"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4100,-7900) 6 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (-150,0) 1.4 46 0 0x1000000 -1 -1 "C2"»
+      «text (150,0) 1.4 45 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4700,-9400) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R5"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "499"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (7200,-2800) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R6"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "4.75K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (8800,-2800) 2 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (130,0) 1.4 110 0 0x1000000 -1 -1 "C4"»
+      «text (-130,0) 1.4 109 0 0x1000000 -1 -1 "4.7n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10200,-2300) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R8"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10200,-3500) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R9"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (6000,-2400) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R10"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (6000,-3300) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R11"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4900,-2800) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "C5"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "430n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (6000,-1300) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R12"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.8K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (6000,-4800) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R13"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "2.8K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (17700,-7200) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R14"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (18800,-6800) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R15"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "2.21K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (16300,-5700) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R16"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "59K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (16300,-4800) 0 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "C6"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (15700,-4400) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R17"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (16900,-4400) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R18"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (20400,-5700) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R19"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (22300,-6500) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R20"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (22300,-7300) 2 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (130,0) 1.4 110 0 0x1000000 -1 -1 "C7"»
+      «text (-130,0) 1.4 109 0 0x1000000 -1 -1 "100p"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (24800,-5300) 6 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (-150,0) 1.4 46 0 0x1000000 -1 -1 "C8"»
+      «text (150,0) 1.4 45 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (25300,-5700) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R21"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "22.1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (26200,-5300) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R22"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "68.1"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (26800,-5700) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R23"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (14900,-4400) 6 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (-150,0) 1.4 46 0 0x1000000 -1 -1 "C9"»
+      «text (150,0) 1.4 45 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (5500,-6900) 6 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (-150,0) 1.4 46 0 0x1000000 -1 -1 "C10"»
+      «text (150,0) 1.4 45 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10200,-1400) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R26"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "1.82K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10200,-5700) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R27"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "1.82K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (4700,-10200) 0 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "C1"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (23800,-5300) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R31"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "20"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (23800,-8800) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R32"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "20"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (17700,-12600) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R7"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (18800,-12200) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R28"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "2.21K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (20400,-11000) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R29"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (22300,-11700) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R30"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "1K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (22300,-12500) 2 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (130,0) 1.4 110 0 0x1000000 -1 -1 "C12"»
+      «text (-130,0) 1.4 109 0 0x1000000 -1 -1 "100p"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (23800,-10600) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R33"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "20"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (23800,-14000) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R34"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "20"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (2000,-6900) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X3"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (13500,-4400) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X1"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (19800,-5700) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X2"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (23300,-5300) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X4"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (23300,-8800) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X6"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (19800,-11000) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X5"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (23300,-10600) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X7"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (23300,-14000) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X8"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (13500,-7100) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X9"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (14000,-4400) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R24"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "10"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (14000,-7100) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R25"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "10"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (12400,-2400) 2 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (130,0) 1.4 110 0 0x1000000 -1 -1 "C3"»
+      «text (-130,0) 1.4 109 0 0x1000000 -1 -1 "22p"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (2400,-6900) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R35"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "10"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (2400,-9300) 2 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (80,0) 1.4 110 0 0x1000000 -1 -1 "R36"»
+      «text (-80,0) 1.4 109 0 0x1000000 -1 -1 "10"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (2000,-9300) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for OPAX828»
+      «library file: |.SUBCKT OPAx828 IN+ IN- VCC VEE OUT\nC_C1 N24458 N24659 3.83N\nC_C10 N37029 N37037 3.95U\nC_C11 MID N2658671 111P\nC_C12 N39124 N39892 7.96F\nC_C13 0 N2425309 1F\nC_C14 0 N2425287 1U\nC_C15 0 N2425325 1F\nC_C16 MID N56849 1F\nC_C17 MID N57325 1F\nC_C18 MID N59747 1F\nC_C19 MID N59865 1F\nC_C2 N25921 N25929 2.65N\nC_C20 MID N65579 1F\nC_C21 MID N65697 1F\nC_C22 MID N68774 1F\nC_C23 N72398 MID 1F\nC_C24 MID N72391 1F\nC_C25 MID N81574 1P\nC_C26 MID N81664 1P\nC_C27 MID SW_OL_OPAx828 1N\nC_C28 VCLP MID 1P\nC_C29 VIMON MID 1P\nC_C3 N27785 N27793 7.96N\nC_C30 VOUT_S MID 1P\nC_C32 MID N2419074 4.0E-16\nC_C33 MID N2525790 3.9E-16\nC_C34 MID N2526890 2.0E-16\nC_C35 MID N2529449 2.0E-16\nC_C36 N2629483 N2629475 79.6P\nC_C37 MID N2647291 2.0E-16\nC_C38 MID N2647323 1.3E-16\nC_C39 MID N36262 1.0E-16\nC_C4 N32347 MID 1F\nC_C40 MID N2661658 7.96F\nC_C5 CLAMP MID 38.43N\nC_C_COM0 ESDP MID 9P\nC_C_COM1 MID ESDN 9P\nC_C_DIFF ESDN ESDP 6P\nE_E1 MID 0 N2425287 0 1\nE_E2 N158495 MID CL_CLAMP MID 1\nE_E3 N161937 MID OUT MID 1\nG_G1 N24458 MID ESDP MID -42.7M\nG_G12 CLAW_CLAMP MID N36262 MID -1M\nG_G13 CL_CLAMP MID CLAW_CLAMP MID -1M\nG_G15 N37029 MID CL_CLAMP N45999 -88.5\nG_G16 N39124 MID N37576 MID -1\nG_G18 VCC_B 0 VCC 0 -1\nG_G19 VEE_B 0 VEE 0 -1\nG_G2 N25415 N25397 N24659 MID -1M\nG_G20 VCC_CLP MID N72398 MID -1M\nG_G21 VEE_CLP MID N72391 MID -1M\nG_G22 N1356345 MID N1356333 MID -1\nG_G23 N1356409 MID N1356429 MID -1\nG_G26 N2419074 MID VSENSE MID -1U\nG_G27 N2525790 MID N2419074 MID -1U\nG_G28 N2526890 MID N2525790 MID -1U\nG_G29 N2529449 MID N2526890 MID -1U\nG_G3 N25921 MID VEE_B MID -471M\nG_G30 N2629483 MID N27793 MID -1\nG_G31 N28311 MID N2629475 MID -500\nG_G32 N2647291 MID N2529449 MID -1U\nG_G33 N2647323 MID N2647291 MID -1U\nG_G34 N36262 MID N2647323 MID -1U\nG_G35 N2658581 MID N37037 MID -2.915\nG_G36 N2661580 MID N2658589 MID -1\nG_G4 N27785 MID VCC_B MID -706U\nG_G5 N28678 N28438 N28311 N25929 -1M\nG_G6 VSENSE MID CLAMP MID -1M\nI_I_B N24207 MID DC 1P\nI_I_OS ESDN MID DC 1F\nI_I_Q VCC VEE DC 5.5M\nR_R1 IN+ ESDP R_NOISELESS 10M\nR_R10 MID N25921 R_NOISELESS 1\nR_R100 N37576 N2661580 R_NOISELESS 92.564K\nR_R101 N2661658 N37576 R_NOISELESS 10K\nR_R102 MID N2661580 R_NOISELESS 1\nR_R11 MID N25929 R_NOISELESS 3\nR_R12 N27793 N27785 R_NOISELESS 10K\nR_R13 MID N27785 R_NOISELESS 1\nR_R14 MID N27793 R_NOISELESS 20.04\nR_R15 N28438 N25415 R_NOISELESS 1M\nR_R16 N28678 N28438 R_NOISELESS 1K\nR_R17 N31303 ESDN R_NOISELESS 1M\nR_R18 MID N31389 R_NOISELESS 1T\nR_R19 MID N31737 R_NOISELESS 1T\nR_R2 IN- ESDN R_NOISELESS 10M\nR_R20 N32236 MID R_NOISELESS 1\nR_R21 N32347 N32236 R_NOISELESS 1M\nR_R22 MID N32510 R_NOISELESS 1MEG\nR_R23 MID CLAMP R_NOISELESS 1MEG\nR_R24 MID VSENSE R_NOISELESS 1K\nR_R3 ESDP MID R_NOISELESS 1T\nR_R32 MID CLAW_CLAMP R_NOISELESS 1K\nR_R33 MID CL_CLAMP R_NOISELESS 1K\nR_R34 N37037 N37029 R_NOISELESS 10K\nR_R35 MID N37029 R_NOISELESS 1\nR_R36 MID N37037 R_NOISELESS 5.22021K\nR_R37 MID N2658581 R_NOISELESS 1\nR_R38 N2658589 N2658581 R_NOISELESS 214\nR_R39 N2658671 N2658589 R_NOISELESS 10K\nR_R4 MID ESDN R_NOISELESS 1T\nR_R40 N39892 N39124 R_NOISELESS 10K\nR_R41 MID N39124 R_NOISELESS 1\nR_R42 MID N39892 R_NOISELESS 204.1\nR_R43 MID N46041 R_NOISELESS 1\nR_R46 VCC_B 0 R_NOISELESS 1\nR_R47 VCC_B N2425309 R_NOISELESS 1M\nR_R48 N2425309 N2425287 R_NOISELESS 1MEG\nR_R49 N2425287 0 R_NOISELESS 1T\nR_R5 MID N24458 R_NOISELESS 1\nR_R50 N2425287 N2425325 R_NOISELESS 1MEG\nR_R51 N2425325 VEE_B R_NOISELESS 1M\nR_R52 VEE_B 0 R_NOISELESS 1\nR_R53 VCC_CLP MID R_NOISELESS 1T\nR_R54 N55560 MID R_NOISELESS 1\nR_R55 N56849 N55560 R_NOISELESS 1M\nR_R56 VEE_CLP MID R_NOISELESS 1T\nR_R57 N57321 MID R_NOISELESS 1\nR_R58 N57325 N57321 R_NOISELESS 1M\nR_R59 N59739 MID R_NOISELESS 1T\nR_R6 N24659 N24458 R_NOISELESS 10K\nR_R60 N59743 MID R_NOISELESS 1\nR_R61 N59747 N59743 R_NOISELESS 1M\nR_R62 N59865 N59881 R_NOISELESS 1M\nR_R63 N59905 MID R_NOISELESS 1T\nR_R64 N59881 MID R_NOISELESS 1\nR_R65 N65567 MID R_NOISELESS 1T\nR_R66 N65575 MID R_NOISELESS 1\nR_R67 N65579 N65575 R_NOISELESS 1M\nR_R68 N65697 N65713 R_NOISELESS 1M\nR_R69 N65737 MID R_NOISELESS 1T\nR_R7 MID N24659 R_NOISELESS 416M\nR_R70 N65713 MID R_NOISELESS 1\nR_R71 N68774 VSENSE R_NOISELESS 1M\nR_R72 VCC_B N72064 R_NOISELESS 1K\nR_R73 N72064 N72398 R_NOISELESS 1M\nR_R74 N72073 VEE_B R_NOISELESS 1K\nR_R75 N72073 N72391 R_NOISELESS 1M\nR_R76 MID VCC_CLP R_NOISELESS 1K\nR_R77 VEE_CLP MID R_NOISELESS 1K\nR_R78 N1356409 MID R_NOISELESS 1\nR_R79 N1356345 MID R_NOISELESS 1\nR_R8 N25415 N25397 R_NOISELESS 1K\nR_R80 V11 N81574 R_NOISELESS 100\nR_R81 V12 N81664 R_NOISELESS 100\nR_R82 N81756 MID R_NOISELESS 1\nR_R83 N81756 SW_OL_OPAx828 R_NOISELESS 100\nR_R84 N158495 VCLP R_NOISELESS 100\nR_R89 MID N2419074 R_NOISELESS 1MEG\nR_R9 N25929 N25921 R_NOISELESS 1MEG\nR_R90 MID N2525790 R_NOISELESS 1MEG\nR_R91 MID N2526890 R_NOISELESS 1MEG\nR_R92 MID N2529449 R_NOISELESS 1MEG\nR_R93 N2629475 N2629483 R_NOISELESS 10K\nR_R94 MID N2629475 R_NOISELESS 20.04\nR_R95 MID N2629483 R_NOISELESS 1\nR_R96 MID N28311 R_NOISELESS 1\nR_R97 MID N2647291 R_NOISELESS 1MEG\nR_R98 MID N2647323 R_NOISELESS 1MEG\nR_R99 MID N36262 R_NOISELESS 1MEG\nR_RDUMMY MID N45999 R_NOISELESS 328.5\nR_RX N45999 N46041 R_NOISELESS 3.285K\nR_RX1 MID N161737 R_NOISELESS 1T\nR_RX2 VIMON N161737 R_NOISELESS 100\nR_RX3 MID N161937 R_NOISELESS 1T\nR_RX4 VOUT_S N161937 R_NOISELESS 100\nV_VCM_MAX N31389 VCC_B -3.5\nV_VCM_MIN N31737 VEE_B 2.5\nV_V_GRN N65737 MID -55\nV_V_GRP N65567 MID 55\nV_V_ISCN N59905 MID -50\nV_V_ISCP N59739 MID 50\nV_V_ORN N1356333 VCLP -7\nV_V_ORP N1356429 VCLP 7\nX_H1 N45999 OUT N161737 MID BLOCK_DC_H1_OPAx828\nX_H2 N1356115 N1356409 V12 MID BLOCK_DC_H2_OPAx828\nX_H3 N1356061 N1356345 V11 MID BLOCK_DC_H3_OPAx828\nX_S1 N1356061 CLAMP N1356061 CLAMP BLOCK_DC_S1_OPAx828\nX_S2 CLAMP N1356115 CLAMP N1356115 BLOCK_DC_S2_OPAx828\nX_U1 ESDP N24207 VNSE_OPAx828 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\nX_U10 VCC_CLP VEE_CLP VOUT_S MID N55560 N57321 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U11 N59739 N59905 VIMON MID N59743 N59881 CLAMP_AMP_LO_OPAx828 PARAMS: G=1\nX_U12 N65567 N65737 N68774 MID N65575 N65713 CLAMP_AMP_HI_OPAx828 PARAMS: G=10\nX_U16 MID N81756 N81574 N81664 OL_SENSE_OPAx828\nX_U18 VIMON MID N72064 VCC_B CLAWP_OPAx828\nX_U19 MID VIMON VEE_B N72073 CLAWN_OPAx828\nX_U21 OUT VCC VEE ESD_OUT_OPAx828\nX_U22 N59747 N59865 CL_CLAMP MID CL_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nX_U23 N65579 N65697 CLAMP MID GR_SRC_OPAx828 PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nX_U25 SW_OL_OPAx828 MID N37029 N37037 SW_OL_OPAx828\nX_U26 VIMON MID MID VCC IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U27 MID VIMON VEE MID IQ_SRC_OPAx828 PARAMS: GAIN=1E-3\nX_U30 N32347 N31303 MID N32510 AOL_1_OPAx828 PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nX_U31 N32510 MID MID CLAMP AOL_2_OPAx828 PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nX_U32 N39892 MID MID N46041 ZO_SRC_OPAx828 PARAMS: GAIN=50 IPOS=1E3 INEG=-1E3\nX_U35 N56849 N57325 CLAW_CLAMP MID CLAW_SRC_OPAx828 PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nX_U36 N24207 MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U37 ESDN MID FEMT_OPAx828 PARAMS: NVRF=1.2\nX_U4 N25397 N24207 VOS_DRIFT_OPAx828 PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nX_U5 ESDN ESDP VCC VEE ESD_IN_OPAx828\nX_U6 N28678 MID N32236 MID N31389 N31737 VCM_CLAMP_OPAx828 PARAMS: GAIN=1\n.MODEL R_NOISELESS RES (T_ABS=-273.15)\n.ENDS OPAx828\n.SUBCKT BLOCK_DC_H1_OPAx828 1 2 3 4\nH_H1 3 4 VH_H1 1K\nVH_H1 1 2 0V\n.ENDS BLOCK_DC_H1_OPAx828\n.SUBCKT BLOCK_DC_H2_OPAx828 1 2 3 4\nH_H2 3 4 VH_H2 1\nVH_H2 1 2 0V\n.ENDS BLOCK_DC_H2_OPAx828\n.SUBCKT BLOCK_DC_H3_OPAx828 1 2 3 4\nH_H3 3 4 VH_H3 -1\nVH_H3 1 2 0V\n.ENDS BLOCK_DC_H3_OPAx828\n.SUBCKT BLOCK_DC_S1_OPAx828 1 2 3 4\nS_S1 3 4 1 2 _S1\nRS_S1 1 2 1G\n.MODEL _S1 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S1_OPAx828\n.SUBCKT BLOCK_DC_S2_OPAx828 1 2 3 4\nS_S2 3 4 1 2 _S2\nRS_S2 1 2 1G\n.MODEL _S2 VSWITCH ROFF=1E12 RON=10M VOFF=0.0V VON=10MV\n.ENDS BLOCK_DC_S2_OPAx828\n.SUBCKT AOL_1_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-4 IPOS=.5 INEG=-.5\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_1_OPAx828\n.SUBCKT AOL_2_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=0.114 IPOS=6.055 INEG=-6.055\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS AOL_2_OPAx828\n.SUBCKT CLAMP_AMP_HI_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=10\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_HI_OPAx828\n.SUBCKT CLAMP_AMP_LO_OPAx828 VC+ VC- VIN COM VO+ VO- PARAMS: G=1\nGVO+ COM VO+ VALUE = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}\nGVO- COM VO- VALUE = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}\n.ENDS CLAMP_AMP_LO_OPAx828\n.SUBCKT CLAWN_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (49, 2.03E-03) (50, 1.50E-02)\n.ENDS CLAWN_OPAx828\n.SUBCKT CLAWP_OPAx828 VC+ VC- IOUT+ IOUT-\nG1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} = (0, 2.00E-03) (48, 2.03E-03) (49, 8.00E-03) (50, 1.50E-02)\n.ENDS CLAWP_OPAx828\n.SUBCKT CLAW_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.11E1 INEG=-0.11E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CLAW_SRC_OPAx828\n.SUBCKT CL_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=0.22E1 INEG=-0.22E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS CL_SRC_OPAx828\n.SUBCKT ESD_IN_OPAx828 ESDN ESDP VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 ESDN VCC ESDN VCC ESD_SW\nS2 ESDP VCC ESDP VCC ESD_SW\nS3 VEE ESDN VEE ESDN ESD_SW\nS4 VEE ESDP VEE ESDP ESD_SW\n.ENDS ESD_IN_OPAx828\n.SUBCKT ESD_OUT_OPAx828 OUT VCC VEE\n.MODEL ESD_SW VSWITCH(RON=50 ROFF=1E12 VON=700E-3 VOFF=100E-3)\nS1 OUT VCC OUT VCC ESD_SW\nS2 VEE OUT VEE OUT ESD_SW\n.ENDS ESD_OUT_OPAx828\n.SUBCKT FEMT_OPAx828 1 2 PARAMS: NVRF=1.2\nE1 3 0 5 0 10\nR1 5 0 {1.184*PWR(NVRF,2)}\nR2 5 0 {1.184*PWR(NVRF,2)}\nG1 1 2 3 0 1E-6\n.ENDS FEMT_OPAx828\n.SUBCKT GR_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1 IPOS=12.10E1 INEG=-12.10E1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS GR_SRC_OPAx828\n.SUBCKT IQ_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=1E-3\nG1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,GAIN*V(VC+,VC-) )}\n.ENDS IQ_SRC_OPAx828\n.SUBCKT OL_SENSE_OPAx828 1 2 3 4\nGSW+ 1 2 VALUE = {IF((V(3,1)>10E-3 | V(4,1)>10E-3),1,0)}\n.ENDS OL_SENSE_OPAx828\n.SUBCKT SW_OL_OPAx828 SW_OL_OPAx828 MID CAP_L CAP_R\n.MODEL OL_SW VSWITCH(RON=1E-3 ROFF=1E12 VON=900E-3 VOFF=800E-3)\nS1 CAP_L CAP_R SW_OL_OPAx828 MID OL_SW\n.ENDS SW_OL_OPAx828\n.SUBCKT VCM_CLAMP_OPAx828 VIN+ VIN- IOUT- IOUT+ VP+ VP- PARAMS: GAIN=1\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}\n.ENDS VCM_CLAMP_OPAx828\n.SUBCKT VNSE_OPAx828 1 2 PARAMS: FLW=0.1 GLF=0.032 RNV=18.8\n.MODEL DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0E-16\nI1 0 7 10E-3\nI2 0 8 10E-3\nD1 7 0 DVN\nD2 8 0 DVN\nE1 3 6 7 8 {GLF}\nR1 3 0 1E9\nR2 3 0 1E9\nR3 3 6 1E9\nE2 6 4 5 0 10\nR4 5 0 {RNV}\nR5 5 0 {RNV}\nR6 3 4 1E9\nR7 4 0 1E9\nE3 1 2 3 4 1\n.ENDS VNSE_OPAx828\n.SUBCKT VOS_DRIFT_OPAx828 VOS+ VOS- PARAMS: DC=7.630E-6 POL=1 DRIFT=0.45E-6\nE1 VOS+ VOS- VALUE={DC+POL*DRIFT*(TEMP-27)}\n.ENDS VOS_DRIFT_OPAx828\n.SUBCKT ZO_SRC_OPAx828 VC+ VC- IOUT+ IOUT- PARAMS: GAIN=400 IPOS=1E3 INEG=-1E3\nG1 IOUT+ IOUT- VALUE={LIMIT(GAIN*V(VC+,VC-),INEG,IPOS)}\n.ENDS ZO_SRC_OPAx828»
+      «shorted pins: false»
+      «line (-1000,400) (-1000,-400) 0 0 0x1000000 -1 -1»
+      «triangle (-1700,600) (-1700,-600) (-300,0) 0 0 0x1000000 0xa0ffff -1 -1»
+      «text (-1000,200) 1 15 0 0x1000000 -1 -1 "X10"»
+      «text (-1000,-50) 1 15 0 0x1000000 -1 -1 "OPAX828"»
+      «pin (-1700,400) (20,0) 1 7 0 0x0 -1 "IN+"»
+      «pin (-1700,-400) (20,0) 1 7 0 0x0 -1 "IN-"»
+      «pin (-1000,400) (100,20) 1 7 0 0x0 -1 "VCC"»
+      «pin (-1000,-400) (350,10) 1 11 0 0x0 -1 "VEE"»
+      «pin (-300,0) (-20,0) 1 11 0 0x0 -1 "OUT"»
+    »
+  »
+  «component (-1000,-6800) 0 0
+    «symbol R
+      «type: R»
+      «description: Resistor(USA Style Symbol)»
+      «shorted pins: false»
+      «line (0,200) (0,180) 0 0 0x1000000 -1 -1»
+      «line (0,-180) (0,-200) 0 0 0x1000000 -1 -1»
+      «zigzag (-80,180) (80,-180) 0 0 0 0x1000000 -1 -1»
+      «text (100,150) 1.4 7 0 0x1000000 -1 -1 "R1"»
+      «text (100,-150) 1.4 7 0 0x1000000 -1 -1 "470K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (-2900,-6800) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V5"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "sine 0 1 20K"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (-1600,-6500) 6 0
+    «symbol C2
+      «type: C»
+      «description: Polarized Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,38) 0 0 0x1000000 -1 -1»
+      «line (0,-15) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (150,38) (-150,38) 0 0 0x1000000 -1 -1»
+      «rect (25,102) (75,98) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (48,75) (52,125) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «arc3p (150,-50) (-150,-56) (0,-306) 0 0 0x1000000 -1 -1»
+      «text (-150,0) 1.4 46 0 0x1000000 -1 -1 "C11"»
+      «text (150,0) 1.4 45 0 0x1000000 -1 -1 "470µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «net (3100,-3600) 1 13 0 "GND"»
+  «net (3900,-3600) 1 13 0 "GND"»
+  «net (3900,-3000) 1 14 0 "+ve"»
+  «net (3100,-3000) 1 14 0 "-ve"»
+  «net (4700,-10600) 1 13 0 "GND"»
+  «net (17700,-7600) 1 13 0 "GND"»
+  «net (16300,-6100) 1 13 0 "GND"»
+  «net (18800,-5100) 1 14 0 "+ve"»
+  «net (18800,-6300) 1 13 0 "-ve"»
+  «net (22300,-4800) 1 14 0 "+ve"»
+  «net (22300,-5900) 1 13 0 "-ve"»
+  «net (12500,-3500) 1 14 0 "+ve"»
+  «net (12500,-5200) 1 13 0 "-ve"»
+  «net (1000,-6300) 1 14 0 "+ve"»
+  «net (1000,-7500) 1 13 0 "-ve"»
+  «net (25300,-6100) 1 13 0 "GND"»
+  «net (26800,-5300) 1 14 0 "OUT"»
+  «net (26800,-6100) 1 13 0 "GND"»
+  «net (22300,-8100) 1 14 0 "+ve"»
+  «net (22300,-9400) 1 13 0 "-ve"»
+  «net (17700,-13000) 1 13 0 "GND"»
+  «net (18800,-10400) 1 14 0 "+ve"»
+  «net (18800,-11600) 1 13 0 "-ve"»
+  «net (22300,-10100) 1 14 0 "+ve"»
+  «net (22300,-11100) 1 13 0 "-ve"»
+  «net (22300,-13400) 1 14 0 "+ve"»
+  «net (22300,-14500) 1 13 0 "-ve"»
+  «net (11600,-4000) 1 11 0 "GND"»
+  «net (21300,-4900) 1 11 0 "GND"»
+  «net (21300,-10200) 1 11 0 "GND"»
+  «net (12500,-6200) 1 14 0 "+ve"»
+  «net (12500,-8000) 1 13 0 "-ve"»
+  «net (1000,-8700) 1 14 0 "+ve"»
+  «net (1000,-9900) 1 13 0 "-ve"»
+  «net (-1000,-7200) 1 13 0 "GND"»
+  «net (-2900,-7200) 1 13 0 "GND"»
+  «junction (25300,-5300)»
+  «junction (24300,-5300)»
+  «junction (24300,-6500)»
+  «junction (24300,-8800)»
+  «junction (24300,-10600)»
+  «junction (24300,-11700)»
+  «junction (23400,-5300)»
+  «junction (23400,-10600)»
+  «junction (23300,-8800)»
+  «junction (23300,-14000)»
+  «junction (23000,-6500)»
+  «junction (23000,-11700)»
+  «junction (21400,-6500)»
+  «junction (21400,-11700)»
+  «junction (21000,-5700)»
+  «junction (21000,-11000)»
+  «junction (19900,-5700)»
+  «junction (19900,-11000)»
+  «junction (17700,-6800)»
+  «junction (17700,-12200)»
+  «junction (17100,-5300)»
+  «junction (16300,-4400)»
+  «junction (16300,-5300)»
+  «junction (14400,-2400)»
+  «junction (14400,-4400)»
+  «junction (13500,-4400)»
+  «junction (13500,-7100)»
+  «junction (11200,-4800)»
+  «junction (10200,-600)»
+  «junction (10200,-2800)»
+  «junction (8100,-2800)»
+  «junction (6000,-1900)»
+  «junction (6000,-2800)»
+  «junction (6000,-3700)»
+  «junction (6000,-6900)»
+  «junction (4700,-6900)»
+  «junction (4700,-7900)»
+  «junction (3400,-6900)»
+  «junction (3400,-7900)»
+  «junction (2900,-6900)»
+  «junction (1900,-6900)»
+  «junction (1900,-9300)»
+  «junction (-1000,-6500)»
+  «wire (3100,-3100) (3100,-3000) "-ve"»
+  «wire (3100,-3600) (3100,-3500) "GND"»
+  «wire (3900,-3100) (3900,-3000) "+ve"»
+  «wire (3900,-3600) (3900,-3500) "GND"»
+  «wire (2900,-6900) (3400,-6900) "N01"»
+  «wire (4700,-10400) (4700,-10600) "GND"»
+  «wire (3400,-6900) (3400,-7100) "N01"»
+  «wire (300,-7300) (-300,-7300) "N02"»
+  «wire (-300,-7300) (-300,-7900) "N02"»
+  «wire (-300,-7900) (3400,-7900) "N02"»
+  «wire (4700,-8800) (4700,-9200) "N03"»
+  «wire (3400,-7500) (3400,-7900) "N02"»
+  «wire (4700,-7100) (4700,-6900) "N01"»
+  «wire (4700,-7900) (4700,-8400) "N04"»
+  «wire (8100,-4800) (8100,-2800) "N05"»
+  «wire (6000,-1100) (6000,-600) "N06"»
+  «wire (6000,-1900) (6000,-1500) "N07"»
+  «wire (6000,-3700) (6000,-3500) "N08"»
+  «wire (6000,-6900) (6000,-5000) "N09"»
+  «wire (10200,-1600) (10200,-2100) "N10"»
+  «wire (6000,-600) (10200,-600) "N06"»
+  «wire (14400,-2400) (14400,-4400) "N06"»
+  «wire (6000,-1900) (4900,-1900) "N07"»
+  «wire (6000,-2200) (6000,-1900) "N07"»
+  «wire (4900,-3000) (4900,-3700) "N08"»
+  «wire (4900,-1900) (4900,-2600) "N07"»
+  «wire (4900,-3700) (6000,-3700) "N08"»
+  «wire (6000,-4600) (6000,-3700) "N08"»
+  «wire (17700,-6800) (17700,-6100) "N11"»
+  «wire (17700,-7600) (17700,-7400) "GND"»
+  «wire (19000,-6800) (19900,-6800) "N12"»
+  «wire (17700,-7000) (17700,-6800) "N11"»
+  «wire (17700,-6800) (18600,-6800) "N11"»
+  «wire (19900,-6800) (19900,-5700) "N12"»
+  «wire (16300,-6100) (16300,-5900) "GND"»
+  «wire (19900,-5700) (19500,-5700) "N12"»
+  «wire (19900,-5700) (20200,-5700) "N12"»
+  «wire (21000,-5700) (21000,-6500) "N13"»
+  «wire (20600,-5700) (21000,-5700) "N13"»
+  «wire (21400,-6500) (22100,-6500) "N13"»
+  «wire (21400,-6500) (21400,-7300) "N13"»
+  «wire (21000,-6500) (21400,-6500) "N13"»
+  «wire (22500,-7300) (23000,-7300) "N14"»
+  «wire (21400,-7300) (22100,-7300) "N13"»
+  «wire (23000,-7300) (23000,-6500) "N14"»
+  «wire (22500,-6500) (23000,-6500) "N14"»
+  «wire (17100,-4400) (24300,-4400) "N14"»
+  «wire (13500,-4400) (13200,-4400) "N15"»
+  «wire (24300,-4400) (24300,-5300) "N14"»
+  «wire (16300,-5500) (16300,-5300) "N16"»
+  «wire (16300,-4400) (16700,-4400) "N17"»
+  «wire (18800,-6100) (18800,-6300) "-ve"»
+  «wire (22300,-5700) (22300,-5900) "-ve"»
+  «wire (12500,-4800) (12500,-5200) "-ve"»
+  «wire (1000,-7300) (1000,-7500) "-ve"»
+  «wire (25000,-5300) (25300,-5300) "N18"»
+  «wire (24300,-5300) (24600,-5300) "N14"»
+  «wire (25300,-5300) (25300,-5500) "N18"»
+  «wire (25300,-5300) (26000,-5300) "N18"»
+  «wire (26800,-5500) (26800,-5300) "OUT"»
+  «wire (26800,-6100) (26800,-5900) "GND"»
+  «wire (26400,-5300) (26800,-5300) "OUT"»
+  «wire (4700,-6900) (3400,-6900) "N01"»
+  «wire (15100,-4400) (15500,-4400) "N19"»
+  «wire (14400,-4400) (14700,-4400) "N06"»
+  «wire (16300,-4600) (16300,-4400) "N17"»
+  «wire (15900,-4400) (16300,-4400) "N17"»
+  «wire (16300,-5000) (16300,-5300) "N16"»
+  «wire (10200,-600) (10200,-1200) "N06"»
+  «wire (8100,-2800) (7400,-2800) "N05"»
+  «wire (4700,-9600) (4700,-10000) "N20"»
+  «wire (6000,-2800) (6000,-2600) "N21"»
+  «wire (10200,-2800) (10200,-3300) "N22"»
+  «wire (6000,-3100) (6000,-2800) "N21"»
+  «wire (6000,-2800) (7000,-2800) "N21"»
+  «wire (22300,-9200) (22300,-9400) "-ve"»
+  «wire (24300,-5300) (24000,-5300) "N14"»
+  «wire (24300,-8800) (24000,-8800) "N14"»
+  «wire (23300,-8800) (23000,-8800) "N23"»
+  «wire (23300,-9800) (23300,-8800) "N23"»
+  «wire (23600,-8800) (23300,-8800) "N23"»
+  «wire (23400,-5300) (23000,-5300) "N24"»
+  «wire (24300,-5300) (24300,-6500) "N14"»
+  «wire (23000,-6500) (24300,-6500) "N14"»
+  «wire (21000,-9800) (23300,-9800) "N23"»
+  «wire (21000,-7800) (23400,-7800) "N24"»
+  «wire (23400,-7800) (23400,-5300) "N24"»
+  «wire (23600,-5300) (23400,-5300) "N24"»
+  «wire (21000,-9200) (21000,-9800) "N23"»
+  «wire (21000,-8400) (21000,-7800) "N24"»
+  «wire (9000,-2800) (10200,-2800) "N22"»
+  «wire (8600,-2800) (8100,-2800) "N05"»
+  «wire (10200,-2500) (10200,-2800) "N22"»
+  «wire (17700,-12200) (17700,-11400) "N25"»
+  «wire (17700,-13000) (17700,-12800) "GND"»
+  «wire (19000,-12200) (19900,-12200) "N26"»
+  «wire (17700,-12400) (17700,-12200) "N25"»
+  «wire (17700,-12200) (18600,-12200) "N25"»
+  «wire (19900,-12200) (19900,-11000) "N26"»
+  «wire (19900,-11000) (19500,-11000) "N26"»
+  «wire (19900,-11000) (20200,-11000) "N26"»
+  «wire (21000,-11000) (21000,-11700) "N27"»
+  «wire (20600,-11000) (21000,-11000) "N27"»
+  «wire (21400,-11700) (22100,-11700) "N27"»
+  «wire (21400,-11700) (21400,-12500) "N27"»
+  «wire (21000,-11700) (21400,-11700) "N27"»
+  «wire (22500,-12500) (23000,-12500) "N14"»
+  «wire (21400,-12500) (22100,-12500) "N27"»
+  «wire (23000,-12500) (23000,-11700) "N14"»
+  «wire (22500,-11700) (23000,-11700) "N14"»
+  «wire (18800,-11400) (18800,-11600) "-ve"»
+  «wire (22300,-11000) (22300,-11100) "-ve"»
+  «wire (22300,-14400) (22300,-14500) "-ve"»
+  «wire (24300,-11700) (24300,-14000) "N14"»
+  «wire (24300,-10600) (24000,-10600) "N14"»
+  «wire (24300,-14000) (24000,-14000) "N14"»
+  «wire (23300,-14000) (23000,-14000) "N28"»
+  «wire (23300,-15000) (23300,-14000) "N28"»
+  «wire (23600,-14000) (23300,-14000) "N28"»
+  «wire (23400,-10600) (23000,-10600) "N29"»
+  «wire (24300,-10600) (24300,-11700) "N14"»
+  «wire (23000,-11700) (24300,-11700) "N14"»
+  «wire (21000,-15000) (23300,-15000) "N28"»
+  «wire (21000,-13100) (23400,-13100) "N29"»
+  «wire (23400,-13100) (23400,-10600) "N29"»
+  «wire (23600,-10600) (23400,-10600) "N29"»
+  «wire (21000,-14400) (21000,-15000) "N28"»
+  «wire (21000,-13600) (21000,-13100) "N29"»
+  «wire (24300,-6500) (24300,-8800) "N14"»
+  «wire (24300,-8800) (24300,-10600) "N14"»
+  «wire (17100,-5300) (17100,-10600) "N16"»
+  «wire (16300,-5300) (17100,-5300) "N16"»
+  «wire (1000,-6300) (1000,-6500) "+ve"»
+  «wire (11200,-4800) (11800,-4800) "N05"»
+  «wire (12500,-3500) (12500,-4000) "+ve"»
+  «wire (17700,-6100) (18100,-6100) "N11"»
+  «wire (18800,-5100) (18800,-5300) "+ve"»
+  «wire (17100,-5300) (18100,-5300) "N16"»
+  «wire (21000,-5700) (21600,-5700) "N13"»
+  «wire (22300,-4800) (22300,-4900) "+ve"»
+  «wire (21300,-4900) (21600,-4900) "GND"»
+  «wire (21000,-9200) (21600,-9200) "N23"»
+  «wire (22300,-8100) (22300,-8400) "+ve"»
+  «wire (21000,-8400) (21600,-8400) "N24"»
+  «wire (17700,-11400) (18100,-11400) "N25"»
+  «wire (18800,-10400) (18800,-10600) "+ve"»
+  «wire (17100,-10600) (18100,-10600) "N16"»
+  «wire (21000,-11000) (21600,-11000) "N27"»
+  «wire (22300,-10100) (22300,-10200) "+ve"»
+  «wire (21300,-10200) (21600,-10200) "GND"»
+  «wire (21000,-14400) (21600,-14400) "N28"»
+  «wire (22300,-13400) (22300,-13600) "+ve"»
+  «wire (21000,-13600) (21600,-13600) "N29"»
+  «wire (11800,-4000) (11600,-4000) "GND"»
+  «wire (10200,-5900) (10200,-6900) "N09"»
+  «wire (10200,-3700) (10200,-5500) "N30"»
+  «wire (14400,-600) (10200,-600) "N06"»
+  «wire (5300,-6900) (4700,-6900) "N01"»
+  «wire (10200,-6900) (6000,-6900) "N09"»
+  «wire (6000,-6900) (5700,-6900) "N09"»
+  «wire (12500,-7500) (12500,-8000) "-ve"»
+  «wire (12500,-6200) (12500,-6700) "+ve"»
+  «wire (14400,-4400) (14200,-4400) "N06"»
+  «wire (12200,-2400) (11200,-2400) "N05"»
+  «wire (14400,-600) (14400,-2400) "N06"»
+  «wire (14400,-2400) (12600,-2400) "N06"»
+  «wire (11200,-2400) (11200,-4800) "N05"»
+  «wire (8100,-4800) (11200,-4800) "N05"»
+  «wire (11800,-6700) (11200,-6700) "N15"»
+  «wire (11200,-6700) (11200,-5700) "N15"»
+  «wire (11200,-5700) (13500,-5700) "N15"»
+  «wire (13500,-5700) (13500,-4400) "N15"»
+  «wire (13800,-4400) (13500,-4400) "N15"»
+  «wire (14200,-7100) (14400,-7100) "N06"»
+  «wire (13500,-7100) (13800,-7100) "N31"»
+  «wire (14400,-7100) (14400,-4400) "N06"»
+  «wire (13500,-7100) (13500,-8600) "N31"»
+  «wire (13200,-7100) (13500,-7100) "N31"»
+  «wire (13500,-8600) (11200,-8600) "N31"»
+  «wire (11200,-8600) (11200,-7500) "N31"»
+  «wire (11200,-7500) (11800,-7500) "N31"»
+  «wire (1900,-6900) (2200,-6900) "N32"»
+  «wire (1000,-9700) (1000,-9900) "-ve"»
+  «wire (1000,-8700) (1000,-8900) "+ve"»
+  «wire (300,-8900) (-300,-8900) "N32"»
+  «wire (-300,-8900) (-300,-8300) "N32"»
+  «wire (-300,-8300) (1900,-8300) "N32"»
+  «wire (1900,-8300) (1900,-6900) "N32"»
+  «wire (1700,-6900) (1900,-6900) "N32"»
+  «wire (2900,-6900) (2900,-9300) "N01"»
+  «wire (2600,-6900) (2900,-6900) "N01"»
+  «wire (1900,-9300) (1700,-9300) "N33"»
+  «wire (2900,-9300) (2600,-9300) "N01"»
+  «wire (300,-9700) (-300,-9700) "N33"»
+  «wire (-300,-9700) (-300,-10300) "N33"»
+  «wire (-300,-10300) (1900,-10300) "N33"»
+  «wire (1900,-10300) (1900,-9300) "N33"»
+  «wire (2200,-9300) (1900,-9300) "N33"»
+  «wire (3900,-7900) (3400,-7900) "N02"»
+  «wire (4300,-7900) (4700,-7900) "N04"»
+  «wire (4700,-7500) (4700,-7900) "N04"»
+  «wire (-1000,-6600) (-1000,-6500) "N34"»
+  «wire (-1000,-7200) (-1000,-7000) "GND"»
+  «wire (-2900,-6600) (-2900,-6500) "N35"»
+  «wire (-2900,-7000) (-2900,-7200) "GND"»
+  «wire (-2900,-6500) (-1800,-6500) "N35"»
+  «wire (-1400,-6500) (-1000,-6500) "N34"»
+  «wire (-1000,-6500) (300,-6500) "N34"»
+  «wire (25300,-6100) (25300,-5900) "GND"»
+  «line (5300,-7400) (5700,-7750) 0 2 0xff0000 -1 -1»
+  «line (5200,-8500) (5650,-8000) 0 2 0xff0000 -1 -1»
+  «line (6600,-2050) (7050,-1950) 0 2 0xff0000 -1 -1»
+  «line (7100,-2050) (6250,-3000) 0 2 0xff0000 -1 -1»
+  «line (8900,-1800) (9800,-1950) 0 2 0xff0000 -1 -1»
+  «line (8850,-2000) (9850,-3400) 0 2 0xff0000 -1 -1»
+  «line (15850,-3850) (16250,-3100) 0 2 0xff0000 -1 -1»
+  «line (16250,-3100) (16850,-3950) 0 2 0xff0000 -1 -1»
+  «text (26900,-6150) 2.5 7 1 0x1000000 -1 -1 "ï»¿Load"»
+  «text (10548,-427) 4 14 1 0x1000000 -1 -1 "ï»¿Tone"»
+  «text (1061,-5800) 4 14 1 0x1000000 -1 -1 "ï»¿Buffer/Balance"»
+  «text (22638,-4040) 4 14 1 0x1000000 -1 -1 "ï»¿Active Volume Control"»
+  «text (-3950,-9480) 1 7 0 0x1000000 -1 -1 "ï»¿.plot noise v(onoise) v(inoise)"»
+  «text (-3750,-9000) 1 7 0 0x1000000 -1 -1 "ï»¿.noise v(out) v5 dec 1K 20 20K"»
+  «text (10900,541) 5 14 1 0x1000000 -1 -1 "ï»¿From Appendix in "An Analytical Approach to Linear Audio Frequency Power\nAmplifier Design: Selected Papers", 5th Edition (2027), by Michael Kiwanuka."»
+  «text (5830,-7930) 2.5 7 1 0x1000000 -1 -1 "ï»¿5K Linear pot."»
+  «text (7050,-1540) 2.5 7 1 0x1000000 -1 -1 "ï»¿5K Linear pot."»
+  «text (16309,-3020) 2.5 14 1 0x1000000 -1 -1 "ï»¿5K Linear pot."»
+  «text (10352,-11179) 4 13 1 0x1000000 -1 -1 "ï»¿LOW-NOISE, LOW-THD LINE-LEVEL \n       AUDIO PREAMPLIFIER"»
+»
+

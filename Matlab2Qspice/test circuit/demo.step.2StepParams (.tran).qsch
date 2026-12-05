@@ -57,12 +57,8 @@
   «wire (1300,500) (1200,500) "OUT"»
   «wire (1500,500) (1300,500) "OUT"»
   «wire (800,500) (600,500) "IN"»
-  «text (100,-900) 1 7 0 0x1000000 -1 -1 "ï»¿.step param C 1Âµ 10Âµ 1Âµ"»
-  «text (100,-1100) 1 7 0 0x1000000 -1 -1 "ï»¿.step param R 1K 10K 1K"»
-  «text (100,-1300) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(OUT)"»
-  «text (100,-1500) 1 7 0 0x1000000 -1 -1 "ï»¿.tran 1000m"»
-  «text (100,-1750) 1 7 0 0x1000000 -1 -1 "ï»¿.meas TimeConstant find time when V(OUT)=(1-exp(-1))"»
-  «text (100,-450) 1 7 0 0x1000000 -1 -1 "ï»¿.param C=10Âµ"»
-  «text (100,-650) 1 7 0 0x1000000 -1 -1 "ï»¿.param R=10K"»
+  «text (100,-1550) 1 7 0 0x1000000 -1 -1 "ï»¿.meas TimeConstant find time when V(OUT)=(1-exp(-1))"»
+  «text (100,-1100) 1 7 0 0x1000000 -1 -1 "ï»¿.step param C 1Âµ 10Âµ 1Âµ\n.step param R 1K 10K 1K\n\n.tran 1000m\n.plot V(OUT)\n\n"»
+  «text (100,950) 1 7 1 0x1000000 -1 -1 "ï»¿Two Step Parameters (.tran)"»
 »
 

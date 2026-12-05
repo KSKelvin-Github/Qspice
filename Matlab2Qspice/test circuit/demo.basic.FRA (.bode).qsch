@@ -213,21 +213,22 @@
   «line (-2200,-800) (4350,-800) 0 2 0xff0000 -1 -1»
   «line (-400,-800) (-400,-2200) 0 2 0xff0000 -1 -1»
   «line (1500,-800) (1500,-2200) 0 2 0xff0000 -1 -1»
-  «text (-2150,-1200) 1 7 1 0x1000000 -1 -1 ".ac dec 100 10 10K"»
-  «text (-250,-1200) 1 7 1 0x1000000 -1 -1 ".tran 20m uic"»
-  «text (1600,-1200) 1 7 0 0x1000000 -1 -1 ".bode Vperturb 20m 100 10K 100m"»
-  «text (-250,-1600) 1 7 0 0x1000000 -1 -1 ".plot tran V(out)\n.plot tran V(gate) \n.plot tran V(ctrl)"»
-  «text (1600,-2050) 1 7 0 0x1000000 -1 -1 ".option bodeampfreq=0"»
-  «text (-2150,-1400) 1 7 0 0x1000000 -1 -1 ".plot ac V(out)/V(ctrl)"»
-  «text (1390,600) 1 7 0 0x1000000 -1 -1 ".param Qfactor=2\n.param fc=1K\n.param R=10"»
-  «text (1390,50) 1 7 0 0x1000000 -1 -1 ".param L=R/2/pi/fc/Qfactor\n.param C=1/((2*pi*fc)**2)/L"»
-  «text (1400,1000) 1 7 1 0x1000000 -1 -1 "LCR network parameters"»
-  «text (-2150,-1000) 1 7 1 0x8000 -1 -1 "AC analysis"»
-  «text (-250,-1000) 1 7 1 0x8000 -1 -1 "Transient analysis"»
-  «text (1600,-1650) 1 7 0 0x1000000 -1 -1 ".option bodein=ctrl\n.option bodeout=out"»
-  «text (1600,-1000) 1 7 1 0x8000 -1 -1 "Bode Frequency Response analysis"»
-  «text (-1100,-400) 1 7 0 0x1000000 -1 -1 ".param fsw = 20K"»
-  «text (1400,-300) 0.8 7 0 0x1000000 -1 -1 ".model Sm SW Ron=1m Roff=10Meg Vt=0.5 Vh=0"»
-  «text (1400,-500) 0.8 7 0 0x1000000 -1 -1 ".model Dm D Ron=1m Roff=10Meg Vfwd=0"»
+  «text (-2150,-1200) 1 7 1 0x1000000 -1 -1 "ï»¿.ac dec 100 10 10K"»
+  «text (-250,-1200) 1 7 1 0x1000000 -1 -1 "ï»¿.tran 20m uic"»
+  «text (1600,-1200) 1 7 0 0x1000000 -1 -1 "ï»¿.bode Vperturb 20m 100 10K 100m"»
+  «text (-250,-1600) 1 7 0 0x1000000 -1 -1 "ï»¿.plot tran V(out)\n.plot tran V(gate) \n.plot tran V(ctrl)"»
+  «text (1600,-2050) 1 7 0 0x1000000 -1 -1 "ï»¿.option bodeampfreq=0"»
+  «text (-2150,-1400) 1 7 0 0x1000000 -1 -1 "ï»¿.plot ac V(out)/V(ctrl)"»
+  «text (1390,600) 1 7 0 0x1000000 -1 -1 "ï»¿.param Qfactor=2\n.param fc=1K\n.param R=10"»
+  «text (1390,50) 1 7 0 0x1000000 -1 -1 "ï»¿.param L=R/2/pi/fc/Qfactor\n.param C=1/((2*pi*fc)**2)/L"»
+  «text (1400,1000) 1 7 1 0x1000000 -1 -1 "ï»¿LCR network parameters"»
+  «text (-2150,-1000) 1 7 1 0x8000 -1 -1 "ï»¿AC analysis"»
+  «text (-250,-1000) 1 7 1 0x8000 -1 -1 "ï»¿Transient analysis"»
+  «text (1600,-1650) 1 7 0 0x1000000 -1 -1 "ï»¿.option bodein=ctrl\n.option bodeout=out"»
+  «text (1600,-1000) 1 7 1 0x8000 -1 -1 "ï»¿Bode Frequency Response analysis"»
+  «text (-1100,-400) 1 7 0 0x1000000 -1 -1 "ï»¿.param fsw = 20K"»
+  «text (1400,-300) 0.8 7 0 0x1000000 -1 -1 "ï»¿.model Sm SW Ron=1m Roff=10Meg Vt=0.5 Vh=0"»
+  «text (1400,-500) 0.8 7 0 0x1000000 -1 -1 "ï»¿.model Dm D Ron=1m Roff=10Meg Vfwd=0"»
+  «text (-2400,2400) 1 7 1 0x1000000 -1 -1 "ï»¿Frequency Response Analysis (SMPS Bode Plots) (.bode)"»
 »
 

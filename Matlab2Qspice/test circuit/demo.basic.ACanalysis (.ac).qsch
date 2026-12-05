@@ -76,8 +76,7 @@
   «wire (500,700) (200,700) "out"»
   «wire (200,700) (0,700) "out"»
   «wire (-1000,700) (-800,700) "in"»
-  «text (-1050,-200) 1 7 0 0x1000000 -1 -1 "ï»¿.ac dec 100 10K 1Meg"»
-  «text (-1050,-400) 1 7 0 0x1000000 -1 -1 "ï»¿.param Cm=1Âµ"»
-  «text (-1050,-600) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(out)"»
+  «text (-1050,-550) 1 7 0 0x1000000 -1 -1 "ï»¿.param Cm=1Âµ\n.ac dec 100 10K 1Meg\n.option MinSaves\n.plot V(out)"»
+  «text (-1050,1150) 1 7 1 0x1000000 -1 -1 "ï»¿Small-Signal AC Analysis (.ac)"»
 »
 

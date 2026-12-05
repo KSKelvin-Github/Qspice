@@ -1,0 +1,4 @@
+.param fsw=10Meg
+.param Coss=200p
+.param Ross=0.4
+.param Rload=500

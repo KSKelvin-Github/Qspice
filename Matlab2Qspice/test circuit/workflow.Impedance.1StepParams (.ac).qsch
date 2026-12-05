@@ -80,10 +80,8 @@
   «wire (600,700) (0,700) "in"»
   «wire (0,700) (-400,700) "in"»
   «rect (-250,1100) (1600,-150) 0 0 2 0x4000000 0x1000000 -1 0 -1»
-  «text (-1300,-350) 1 7 0 0x1000000 -1 -1 "ï»¿.ac dec 100 1Meg 100Meg"»
+  «text (-1350,-950) 1 7 0 0x1000000 -1 -1 "ï»¿.step param R 10 100 10\n.ac dec 100 1Meg 100Meg\n.func Zin() V(in)/-I(V1)\n.plot LIN Zin"»
   «text (-200,1000) 1 7 1 0x1000000 -1 -1 "ï»¿Impedance Z"»
-  «text (-1300,-600) 1 7 1 0x8000 -1 -1 "ï»¿Impedance formula Zin = V(in)/-I(V1)"»
-  «text (-1300,-850) 1 7 0 0x1000000 -1 -1 "ï»¿.func Zin() V(in)/-I(V1)"»
-  «text (-1300,-1150) 1 7 0 0x1000000 -1 -1 "ï»¿.step param R 10 100 10"»
+  «text (-1300,-400) 1 7 1 0x8000 -1 -1 "ï»¿Impedance formula Zin = V(in)/-I(V1)"»
 »
 

@@ -42,8 +42,8 @@
   «arc3p (600,-200) (500,-300) (500,-200) 0 0 0x1000000 -1 -1»
   «text (-800,550) 1 7 0 0x1000000 -1 -1 "XSEN1"»
   «text (-800,400) 1 7 0 0x1000000 -1 -1 "VISENSOR"»
-  «text (-800,-1750) 1 7 0 0x0 -1 -1 "mixerFreq=<10Meg> ;mixer frequency"»
-  «text (-800,-1600) 1 7 0 0x0 -1 -1 "Zo=<50> ;charactertic impedance"»
+  «text (-800,-1750) 1 7 0 0x0 -1 -1 "mixerFreq=<10Meg> Mixer Frequency (Hz)"»
+  «text (-800,-1600) 1 7 0 0x0 -1 -1 "Zo=<50> Charactertic Impedance (ohms)"»
   «text (270,-100) 1 0 1 0x1000000 -1 -1 "I"»
   «text (280,-900) 1 0 1 0x1000000 -1 -1 "Q"»
   «text (-150,-590) 0.681 0 1 0x1000000 -1 -1 "osc"»

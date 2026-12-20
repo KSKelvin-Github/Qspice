@@ -1,0 +1,25 @@
+ÿØÿÛ«symbol UniversalOpAmp4
+  «type: X»
+  «description: (LTspice) UniversalOpAmp4»
+  «library file: |.subckt level4 1 2 3 4 5\nXA1 2 N003 COM COM COM COM OTA COM LTspiceOTA-SymVddVss-A1 G=1u Iout=1m in={in} ink={ink} en={en} enk={enk} Vhigh=1e308 Vlow=-1e308\n.subckt LTspiceOTA-SymVddVss-A1 N1 N2 N3 N4 N5 N6 N7 N8\nÃ1 Vdd Vss O1 N1 N2 N3 N4 ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ MultGmAmp Gm=Gm Iout=Iout Isnk=abs(Isink) VOS1=ref EN=en ENK=enk IN=in INK=ink Rout=Rout Capvdd=Cout/2 Capvss=Cout/2 Vdsat=1p\n×1 «O1 0 N7 N6» Turns=1 1\nV1 Vdd 0 Vdd\nV2 Vss 0 Vss\n.param g=1 Vhigh=2 Vlow=0 Iout=10µ Isink=Iout ref=0 en=0 enk=0 in=0 ink=0 Rout=1/1e-12 Cout=0\n.param Gm=max(1p,g)\n.param Vdd=min(Vhigh,1e9)\n.param Vss=max(Vlow,-1e9)\n.ends LTspiceOTA-SymVddVss-A1\nG1 COM PM Sense COM 1u\nR2 PM COM 1Meg Noiseless\nC1 PM COM {X*Cout/Avol}\nR5 1 COM {Rin} noiseless\nR10 AOL1 COM 1Meg Noiseless\nXDOI RO 5 LIM\nI2 Railp 3 {1m*rail}\nR11 Railp 3 1k\nC5 Railp 3 1n\nI3 4 Railn {1m*rail}\nR13 Railn 4 1k\nC6 Railn 4 1n\nG11 COM RO Vlim COM {1/Ro}\nR20 RO COM {Ro} Noiseless\nC7 5 RO 1p\nR23 N005 3 1Meg Noiseless\nR24 N005 4 1Meg Noiseless\nC8 N005 0 1\nE1 COM 0 N005 0 1\nR25 COM 0 1Meg Noiseless\nR12 Vn COM 1\nR14 COM Vp 1\nBVout Vlim COM I=Uplim(Dnlim(V(Vp,Vn), {-IClaw}, 1m), {IClaw}, 1m)\nB1 COM Vp I=IF(V(5,COM)>V(railp,COM), ((V(5,COM)-V(railp,COM))*{Gclaw}),0)\nB2 COM Vn I=IF(V(5,COM)<V(railn,COM), ((V(railn,COM)-V(5,COM))*{Gclaw}),0)\nC2 COM Vp 1n\nC3 COM Vn 1n\nR9 GRn COM 1 Temp=-273.15\nR21 COM GRp 1 Temp=-273.15\nBGR AOL1 COM I=Uplim(Dnlim(V(Grp,GRn), {-2*slew*Cout}, 1m), {2*slew*Cout}, 1m)\nB3 COM GRp I=IF(V(Sense,COM)>{Grossp}, ((V(Sense,COM)-{Grossp})*{GGr}),0)\nB4 COM GRn I=IF(V(Sense,COM)<{Grossn}, (({Grossn}-V(Sense,COM))*{GGr}),0)\nC9 COM GRp 1p\nC10 GRn COM 1p\nG2 COM Sense AOL1 COM 1u\nR22 Sense COM 1Meg Noiseless\nG3 COM Vlim PM COM 1m\nR26 Vlim COM 1k Noiseless\nC11 2 1 {Cdiff}\nC12 COM 2 {Ccm}\nC13 COM 1 {Ccm}\nR3 COM 2 {Rin} noiseless\nC14 AOL1 COM {Cout}\nV5 N003 1 {Vos}\nR27 OTA COM 1Meg Noiseless\nB5 COM AOL1 I=Uplim(Dnlim({Avol/1Meg}* V(OTA,COM), {-slew*Cout}, 1m), {slew*Cout}, 1m)\n.param Cout={Avol/GBW/2/pi/1Meg}\n.param Gclaw=2 Iclaw={2*slew*Cout}\n.param Grossp={Ro*ilimit+50} Grossn={Ro*(-ilimit)-50} GGr=1\n.param IClawp={2*Grossp*1m} IClawn={2*Grossn*1m}\n.param X table(phimargin,29.4,3.5,32.1,2.9,33.8,2.6,35.8,2.3,38.1,2,40.9,1.7,43.2,1.5,45.9, 1.3,49.2,1.1,53.2,0.9,58.2,0.7,64.7,0.5,73,0.3,86.1,0.05)\n.subckt LIM A K Ilimit={ilimit} Revilimit={ilimit} Ron=1m\nD1 A N001 Dq\nI1 N001 N002 Ilimit Vsat=2*Ilimit*max(Ron-1m,1m)\nI2 K N002 RevIlimit Vsat=2*RevIlimit*max(Ron-1m,1m)\n.model Dq D Ron=1m Vfwd=1n Vrev=1n Roff=1m Epsilon=1u\n.ends LIM\n.param Avol=1Meg GBW=10Meg Slew=10Meg rail=0 Vos=0 ilimit=25m\n.param en=0 enk=0 in=0 ink=0 phimargin=45 Rin=500Meg Ro=1k Ccm=1p Cdiff=2p\n.ends level4»
+  «shorted pins: false»
+  «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+  «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+  «line (-100,-150) (-100,-250) 0 0 0x1000000 -1 -1»
+  «line (-200,-450) (-200,450) 0 0 0x1000000 -1 -1»
+  «line (-200,450) (400,0) 0 0 0x1000000 -1 -1»
+  «line (400,0) (-200,-450) 0 0 0x1000000 -1 -1»
+  «line (50,300) (110,300) 0 0 0x1000000 -1 -1»
+  «line (80,330) (80,270) 0 0 0x1000000 -1 -1»
+  «line (50,-300) (110,-300) 0 0 0x1000000 -1 -1»
+  «text (200,650) 1 7 0 0x1000000 -1 -1 "X1"»
+  «text (-150,0) 1 7 0 0x1000000 -1 -1 "level4"»
+  «text (200,500) 1 7 0 0x1000000 -1 -1 "Avol=1Meg GBW=10Meg Slew=10Meg"»
+  «text (200,350) 1 7 0 0x1000000 -1 -1 "Ilimit=25m Rail=0 Vos=0 Phimargin=45"»
+  «text (200,200) 1 7 0 0x1000000 -1 -1 "En=0 Enk=0 In=0 Ink=0 Rin=500Meg Ro=1k Ccm=1p Cdiff=2p"»
+  «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "IN+"»
+  «pin (-200,200) (20,0) 1 15 0 0x0 -1 "IN-"»
+  «pin (0,300) (20,0) 1 15 0 0x0 -1 "Vdd"»
+  «pin (0,-300) (-20,0) 1 15 0 0x0 -1 "Vss"»
+  «pin (400,0) (-20,0) 1 15 0 0x0 -1 "OUT"»
+»
